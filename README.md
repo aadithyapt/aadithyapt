@@ -1,93 +1,98 @@
-<h1 align="center">Hi 👋, I'm ADITHYA</h1>
-<h3 align="center">A Passionate Data Analyst | Turning Data into Insights | Storytelling with Numbers</h3> 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F80ED,100:9B51E0&height=250&section=header&text=Adithya%20P%20T&fontSize=45&fontColor=fff&fontAlignY=35&animation=fadeIn&desc=Head%20of%20Data%20Analytics%20%7C%20Trainer%20%7C%20Data%20Storyteller&descAlignY=55&descSize=18&descAlign=50" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F80ED&center=true&vCenter=true&width=700&lines=Turning+Raw+Data+into+Real+Decisions+%F0%9F%93%8A;Excel+%7C+Power+BI+%7C+SQL+%7C+Python+%7C+GCP;Training+the+Next+Gen+of+Data+Analysts+%F0%9F%9A%80;Mock+Interviews+%7C+Career+Mentoring+%F0%9F%8E%A4" alt="Typing SVG" />
+
+<a href="https://www.linkedin.com/in/adithyapt/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://www.instagram.com/datawithadithya/?hl=en" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+<a href="mailto:aadithyapt1648@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+
+</div>
 
 
----
+## About
 
-<h3 align="center">📊 About Me</h3>
-<p align="center">
-  <img src="https://media.giphy.com/media/1GEATImIxEXVR79Dhk/giphy.gif" alt="Working with Data" width="300" height="150"/>
-</p>
+I lead data analytics practice and train professionals to think with data — from messy source systems to executive-ready insight.
 
-- 🔍 **Data-Driven Decision Maker**: Passionate about uncovering insights through data analysis to drive strategic decisions.
-- 🛠️ **Technical Skills**: Proficient in **Excel**, **Power BI**, **Python**, **SQL**, and **Data Visualization**.
-- 🌱 **Continuous Growth**: Committed to ongoing learning and upskilling to stay at the forefront of data science and analytics.
-- 🤝 **Collaborative Mindset**: Enthusiastic about working on innovative data projects, leveraging machine learning and predictive modeling to solve real-world problems.
-- 📫 **Get in Touch**: Reach me at **aadithyapt1648@gmail.com** – let's turn data into actionable insights together!
+My work sits at the intersection of analytics leadership, hands-on analysis, and teaching. I build reporting systems that leaders actually use, coach analysts on method and storytelling, and run training programs in data analytics and data science.
 
----
-
-<h3 align="center">🌟 Fun Facts</h3>
-
-- ⚡ I thrive on creating dashboards that uncover hidden trends.
-- 🧩 Solving puzzles in data keeps me inspired every day!
-
----
-
-<h3 align="center">🤝 Connect With Me 📬</h3>
-
-<p align="center">
-  <a href="mailto:aadithyapt1648@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=red" alt="Email" style="border-radius: 50%; margin-bottom: 10px;" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/adithyapt" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5" alt="LinkedIn" style="border-radius: 50%; margin-bottom: 10px;" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.instagram.com/adit.hya1625/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=E4405F" alt="Instagram" style="border-radius: 50%; margin-bottom: 10px;" />
-  </a>
-</p>
-
-✨ Let’s transform data into stories together!
+- Head of Data Analytics — strategy, delivery, and quality of insight
+- Data Analyst — SQL, dashboards, experimentation, and business storytelling
+- Trainer — data analytics and data science for working professionals and teams
 
 ---
 
-<h3 align="center">🌟 Languages and Tools</h3>
-<p align="center">
-  <a href="https://www.python.org" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="50" height="50"/>
-  </a>
-  <a href="https://powerbi.microsoft.com/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" width="50" height="50"/>
-  </a>
- 
-  <a href="https://jupyter.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter" width="50" height="50"/>
-  </a>
-  <a href="https://www.tableau.com/" target="_blank">
-    <img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" alt="Tableau" width="50" height="50"/>
-  </a>
- 
-<a href="https://en.wikipedia.org/wiki/SQL" target="_blank">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Sql_data_base_with_logo.png" alt="SQL" width="50" height="50"/>
-</a>
-<a href="https://www.microsoft.com/en/microsoft-365/excel" target="_blank">
-  <img src="https://cdn-icons-png.flaticon.com/512/732/732220.png" alt="Excel" width="50" height="50"/>
-</a>
-</p>
+## What I do
+
+| Area | Focus |
+| :--- | :--- |
+| Leadership | Analytics roadmaps, KPI frameworks, stakeholder alignment, team capability |
+| Analysis | Business questions, metric design, cohort and funnel analysis, forecasting |
+| Delivery | Dashboards, automated reports, data models, documentation |
+| Training | Analytics thinking, SQL, visualization, statistics, applied data science |
 
 ---
 
-<h3 align="center">📈 My GitHub Stats</h3>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aadithyapt&show_icons=true&theme=radical" alt="aadithyapt Stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadithyapt&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+## Skills
+
+### Languages & querying
+
+Python SQL R Excel DAX
+
+### Analytics & visualization
+
+Power BI Tableau Looker Studio Excel Dashboards Storytelling with data
+
+### Data science & methods
+
+Statistics A/B testing Regression Clustering Time series Machine learning (applied)
+
+### Data stack
+
+ETL / ELT Data modeling Excel / Google Sheets Pandas NumPy Scikit-learn
+
+### Leadership & teaching
+
+Analytics strategy KPI design Workshop facilitation Curriculum design Mentoring
 
 ---
 
+## Selected work
 
+> Replace the links and titles below with your live dashboards, case studies, and GitHub repos.
 
+| Project | Role | Outcome |
+| :--- | :--- | :--- |
+| Executive analytics stack | Head of Analytics | Single source of truth for leadership KPIs |
+| Sales & operations dashboards | Lead analyst | Faster decisions; less manual reporting |
+| Analytics academy | Trainer | End-to-end analytics and data science programs |
 
-<h3 align="center">🚀 Let's Collaborate!</h3>
-<p align="center">
-  <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExYWppcXJ3MDJraWpoaXo0ejdiczZnNnR1N2l5OXJscTZ6cnMyanJqNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/mIcH8OyRwpapbmYBgO/giphy.gif" alt="Collaboration" width="300" height="200"/>
-</p>
+---
+
+## Teaching & training
+
+I design and deliver programs that move people from tools to judgment:
+
+- Data analytics for business professionals
+- SQL and dashboarding for analysts
+- Applied statistics and data science foundations
+- How to brief stakeholders and present insight
+
+---
+
+## Connect
+
+Open to analytics leadership conversations, consulting, training partnerships, and speaking.
+
+- [Linkedin](https://www.linkedin.com/in/adithyapt/)
+- [Email](mailto:aadithyapt1648@gmail.com)
+- [GitHub](https://github.com/aadithyapt)
+
+---
+
+<div align="center">
+
+*Measure what matters. Teach what lasts. Ship insight that changes the next decision.*
+
+</div>
