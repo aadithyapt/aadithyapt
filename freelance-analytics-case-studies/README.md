@@ -1,8 +1,8 @@
 # Freelance Analytics Case Studies
 
-A collection of freelance-ready analytics case studies covering business intelligence, operational analytics, Excel-ready reporting automation, evidence-based AI workflows and machine learning. All datasets are reproducible **synthetic data**, not confidential client records, actual consulting engagements or promised business results.
+I use this collection to showcase how I approach real-world business problems through data analytics, business intelligence, reporting automation and machine learning. Each case study includes practical analysis, reproducible code and measurable results. I use **synthetic datasets** to demonstrate my analytical methods without exposing confidential client information; these are portfolio demonstrations, not completed client engagements.
 
-## Portfolio projects
+## My projects
 
 | Case study | Business question | Deliverables |
 |---|---|---|
@@ -68,7 +68,7 @@ All identifiers are fictitious. Currency fields are in INR; rates are proportion
 
 Confirm scope, data definitions, privacy obligations and measurable business objectives; replace synthetic inputs with authorized client data; reconcile KPI outputs independently; and validate reporting assumptions and model behavior with stakeholders.
 
-## Professional links
+## Connect with me
 
 - [GitHub Profile](https://github.com/aadithyapt)
 - [LinkedIn Profile](https://www.linkedin.com/in/adithyapt/)
