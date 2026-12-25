@@ -51,6 +51,25 @@ Based in Kerala, India | Available for remote projects worldwide.
 
 ---
 
+## Freelance Analytics Case Studies
+
+Six client-oriented analytics demonstrations with reproducible **synthetic datasets**, source code, validated KPI results, and an interactive HTML dashboard. These are portfolio projects, not claims of completed client engagements.
+
+| Case study | Business solution |
+| :--- | :--- |
+| Sales & Profitability | Regional revenue, gross profit, margin and monthly performance |
+| HR & Attendance | Department-level workforce coverage, absenteeism and overtime |
+| Inventory & Manufacturing | Reorder alerts, inventory valuation and production OEE |
+| Excel Reporting Automation | Consolidation, cleaning, duplicate checks and Excel-ready reporting |
+| Verified AI-Assisted Analytics | Source-grounded answers and evidence-only LLM prompt workflow |
+| Customer Churn | Predictive analytics with held-out model evaluation |
+
+[**Explore all six case studies**](freelance-analytics-case-studies/) · [Source code](freelance-analytics-case-studies/analysis.py) · [Sample datasets](freelance-analytics-case-studies/data/) · [Analysis outputs](freelance-analytics-case-studies/outputs/)
+
+The collection includes a local interactive dashboard, Python scripts, SQL queries, documented business definitions and independent validation checks. Download or clone the folder and open `dashboard.html` to explore the results.
+
+---
+
 ## Featured Projects
 
 ### Sales Performance Dashboard

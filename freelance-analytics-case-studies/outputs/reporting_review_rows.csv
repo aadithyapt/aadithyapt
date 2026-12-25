@@ -1,0 +1,7 @@
+order_id,date,region,quantity,unit_price_inr,source,reason
+S00000,2026-06-10,West,2,307.65,raw_export_1.csv,Duplicate transaction
+BAD0,2026-06-10,,3,25.0,raw_export_1.csv,Invalid or incomplete row
+S00400,2026-02-18,West,7,4402.28,raw_export_2.csv,Duplicate transaction
+BAD1,2026-02-18,,3,25.0,raw_export_2.csv,Invalid or incomplete row
+S00800,2026-03-14,North,4,362.83,raw_export_3.csv,Duplicate transaction
+BAD2,2026-03-14,,3,25.0,raw_export_3.csv,Invalid or incomplete row

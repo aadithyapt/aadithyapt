@@ -1,0 +1,17 @@
+[
+  {
+    "question": "What is total net revenue?",
+    "answer": "INR 12,024,468.08",
+    "source": "sales.csv: quantity \u00d7 unit price \u00d7 (1 \u2212 discount_rate)"
+  },
+  {
+    "question": "What is gross margin?",
+    "answer": "28.8%",
+    "source": "sales.csv: summed gross profit \u00f7 summed revenue"
+  },
+  {
+    "question": "Which region had the highest revenue?",
+    "answer": "South",
+    "source": "outputs/sales_by_region.csv: sort net revenue descending"
+  }
+]

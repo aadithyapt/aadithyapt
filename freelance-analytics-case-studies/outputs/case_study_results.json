@@ -1,0 +1,245 @@
+{
+  "sales": {
+    "rows": 1200,
+    "metrics": [
+      [
+        "Net revenue (INR)",
+        12024468.08
+      ],
+      [
+        "Gross profit (INR)",
+        3463261.47
+      ],
+      [
+        "Gross margin (%)",
+        28.8
+      ]
+    ],
+    "chartTitle": "Revenue by region (INR)",
+    "chart": [
+      {
+        "label": "South",
+        "value": 3200379.6
+      },
+      {
+        "label": "West",
+        "value": 3033823.04
+      },
+      {
+        "label": "East",
+        "value": 3019059.32
+      },
+      {
+        "label": "North",
+        "value": 2771206.12
+      }
+    ],
+    "insight": "South leads net revenue; review contribution margins before deciding budget allocation."
+  },
+  "hr": {
+    "rows": 2400,
+    "metrics": [
+      [
+        "Employees",
+        80
+      ],
+      [
+        "Absence rate (%)",
+        7.4
+      ],
+      [
+        "Overtime hours",
+        1630
+      ]
+    ],
+    "chartTitle": "Absence rate by department (%)",
+    "chart": [
+      {
+        "label": "Operations",
+        "value": 11.06
+      },
+      {
+        "label": "Support",
+        "value": 6.33
+      },
+      {
+        "label": "Sales",
+        "value": 6.09
+      },
+      {
+        "label": "Finance",
+        "value": 5.56
+      }
+    ],
+    "insight": "Operations has the highest absence rate in the simulated period; review shift coverage and staffing processes rather than drawing individual performance conclusions."
+  },
+  "manufacturing": {
+    "rows": 240,
+    "metrics": [
+      [
+        "SKUs at reorder point",
+        30
+      ],
+      [
+        "Closing inventory value (INR)",
+        14132583.53
+      ],
+      [
+        "Overall OEE (%)",
+        75.3
+      ]
+    ],
+    "chartTitle": "Overall equipment effectiveness by line (%)",
+    "chart": [
+      {
+        "label": "Line A",
+        "value": 73.68
+      },
+      {
+        "label": "Line B",
+        "value": 76.04
+      },
+      {
+        "label": "Line C",
+        "value": 76.32
+      }
+    ],
+    "insight": "Prioritize reorder review and investigate downtime and quality losses on the lowest-OEE production line."
+  },
+  "automation": {
+    "rows": 1206,
+    "metrics": [
+      [
+        "Input exports",
+        3
+      ],
+      [
+        "Rows removed",
+        6
+      ],
+      [
+        "Clean rows",
+        1200
+      ]
+    ],
+    "chartTitle": "Monthly gross sales before discount (INR)",
+    "chart": [
+      {
+        "label": "2026-01",
+        "value": 2370528.68
+      },
+      {
+        "label": "2026-02",
+        "value": 2359789.54
+      },
+      {
+        "label": "2026-03",
+        "value": 2064153.86
+      },
+      {
+        "label": "2026-04",
+        "value": 2279870.06
+      },
+      {
+        "label": "2026-05",
+        "value": 2116987.64
+      },
+      {
+        "label": "2026-06",
+        "value": 1860437.97
+      }
+    ],
+    "insight": "The repeatable pipeline normalizes regional names, removes duplicates, quarantines conflicting IDs, and produces an Excel-ready monthly report and reviewable audit."
+  },
+  "ai": {
+    "rows": 1200,
+    "metrics": [
+      [
+        "Verified questions",
+        3
+      ],
+      [
+        "Source datasets",
+        1
+      ],
+      [
+        "Answers with source references",
+        3
+      ]
+    ],
+    "chartTitle": "Authoritative net revenue by region (INR)",
+    "chart": [
+      {
+        "label": "South",
+        "value": 3200379.6
+      },
+      {
+        "label": "West",
+        "value": 3033823.04
+      },
+      {
+        "label": "East",
+        "value": 3019059.32
+      },
+      {
+        "label": "North",
+        "value": 2771206.12
+      }
+    ],
+    "insight": "This demo uses deterministic calculations and source attribution. The optional LLM prompt workflow provides a grounded explanation for human verification; no live LLM test was run.",
+    "questions": [
+      {
+        "question": "What is total net revenue?",
+        "answer": "INR 12,024,468.08",
+        "source": "sales.csv: quantity \u00d7 unit price \u00d7 (1 \u2212 discount_rate)"
+      },
+      {
+        "question": "What is gross margin?",
+        "answer": "28.8%",
+        "source": "sales.csv: summed gross profit \u00f7 summed revenue"
+      },
+      {
+        "question": "Which region had the highest revenue?",
+        "answer": "South",
+        "source": "outputs/sales_by_region.csv: sort net revenue descending"
+      }
+    ]
+  },
+  "churn": {
+    "rows": 1000,
+    "metrics": [
+      [
+        "Holdout ROC-AUC",
+        0.839
+      ],
+      [
+        "Holdout accuracy (%)",
+        78.4
+      ],
+      [
+        "Holdout recall (%)",
+        66.3
+      ]
+    ],
+    "chartTitle": "Holdout confusion matrix (customers)",
+    "chart": [
+      {
+        "label": "True negative",
+        "value": 135.0
+      },
+      {
+        "label": "False positive",
+        "value": 23.0
+      },
+      {
+        "label": "False negative",
+        "value": 31.0
+      },
+      {
+        "label": "True positive",
+        "value": 61.0
+      }
+    ],
+    "insight": "A baseline model estimates risk on unseen synthetic records. Review recall, precision, fairness and cost before selecting a threshold or using it operationally. No real-client performance claim."
+  }
+}

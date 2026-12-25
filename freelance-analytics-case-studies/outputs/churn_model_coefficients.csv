@@ -1,0 +1,6 @@
+feature,standardized_log_odds_coefficient
+tenure_months,-0.890944697714789
+orders_last_90d,-0.3439956033281746
+days_since_last_order,1.2269467580154891
+support_tickets,0.3222239065614602
+monthly_spend_inr,-0.14872366247648489
