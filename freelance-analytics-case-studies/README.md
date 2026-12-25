@@ -28,7 +28,7 @@ I use these six case studies to demonstrate my approach to business intelligence
 | Verified AI-Assisted Analytics | [View](preview_ai.png) |
 | Customer Churn Analysis | [View](preview_churn.png) |
 
-Each preview is generated from the computed project outputs. The interactive HTML includes the same analytical views and a case-study selector.
+Each preview is generated from the computed project outputs. The interactive HTML includes the same analytical views and a case-study selector. Each case study uses a distinct report layout and visual theme suited to its subject.
 
 ## Run from source
 
