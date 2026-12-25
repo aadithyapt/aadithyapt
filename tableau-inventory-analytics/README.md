@@ -2,7 +2,9 @@
 
 I demonstrate a retail inventory monitoring workflow using 150 synthetic SKU records. The analysis highlights ending stock, inventory value and products at or below reorder levels.
 
-![Data-derived dashboard design](dashboard_preview.png)
+![Data-derived interactive dashboard design](dashboard_preview.png)
+
+**[Explore the interactive dashboard](dashboard.html)** — download the HTML file and open it in a browser. Use the filter and Reset button to explore the calculated views offline.
 
 - [Source CSV](inventory.csv)
 - [Analyzed CSV with calculated fields](inventory_analysis.csv)

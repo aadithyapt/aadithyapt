@@ -64,6 +64,8 @@ Here I share six practical case studies that demonstrate how I approach business
 | Verified AI-Assisted Analytics | Source-grounded answers and evidence-only LLM prompt workflow |
 | Customer Churn | Predictive analytics with held-out model evaluation |
 
+[![Freelance analytics dashboard preview](freelance-analytics-case-studies/dashboard_preview.png)](freelance-analytics-case-studies/)
+
 [**Explore all six case studies**](freelance-analytics-case-studies/) · [Source code](freelance-analytics-case-studies/analysis.py) · [Sample datasets](freelance-analytics-case-studies/data/) · [Analysis outputs](freelance-analytics-case-studies/outputs/)
 
 I have included an interactive dashboard, Python scripts, SQL queries, documented business definitions and independent validation checks. Download or clone the folder and open `dashboard.html` to explore the results.

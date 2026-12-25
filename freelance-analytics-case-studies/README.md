@@ -1,8 +1,8 @@
 # Freelance Analytics Case Studies
 
-I use this collection to showcase how I approach real-world business problems through data analytics, business intelligence, reporting automation and machine learning. Each case study includes practical analysis, reproducible code and measurable results. I use **synthetic datasets** to demonstrate my analytical methods without exposing confidential client information; these are portfolio demonstrations, not completed client engagements.
+I use these six case studies to demonstrate my approach to business intelligence, operational analytics, Excel-ready reporting automation, evidence-based AI workflows and machine learning. All datasets are reproducible **synthetic data**, not confidential client records, actual consulting engagements or promised business results.
 
-## My projects
+## Portfolio projects
 
 | Case study | Business question | Deliverables |
 |---|---|---|
@@ -15,7 +15,20 @@ I use this collection to showcase how I approach real-world business problems th
 
 ## Preview the results
 
-Open `dashboard.html` from the repository locally (no external network or server required). Select one of the six case studies to explore computed KPIs, charts, findings and source files.
+![Sales and profitability dashboard](dashboard_preview.png)
+
+**[Download the interactive dashboard](dashboard.html)** and open it in your browser locally (no external network or server required). Select a case study to explore its computed KPIs, charts and findings.
+
+| Case study | Data-derived dashboard preview |
+|---|---|
+| Sales & Profitability | [View](dashboard_preview.png) |
+| HR & Attendance | [View](preview_hr.png) |
+| Inventory & Manufacturing | [View](preview_manufacturing.png) |
+| Excel Reporting Automation | [View](preview_automation.png) |
+| Verified AI-Assisted Analytics | [View](preview_ai.png) |
+| Customer Churn Analysis | [View](preview_churn.png) |
+
+Each preview is generated from the computed project outputs. The interactive HTML includes the same analytical views and a case-study selector.
 
 ## Run from source
 
@@ -68,7 +81,7 @@ All identifiers are fictitious. Currency fields are in INR; rates are proportion
 
 Confirm scope, data definitions, privacy obligations and measurable business objectives; replace synthetic inputs with authorized client data; reconcile KPI outputs independently; and validate reporting assumptions and model behavior with stakeholders.
 
-## Connect with me
+## Professional links
 
-- [GitHub Profile](https://github.com/aadithyapt)
-- [LinkedIn Profile](https://www.linkedin.com/in/adithyapt/)
+- [My GitHub](https://github.com/aadithyapt)
+- [My LinkedIn](https://www.linkedin.com/in/adithyapt/)
