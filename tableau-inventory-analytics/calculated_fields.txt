@@ -1,0 +1,3 @@
+Ending Units = [opening_units] + [received_units] - [consumed_units]
+Inventory Value = [Ending Units] * [unit_cost_inr]
+Reorder Flag = IF [Ending Units] <= [reorder_level] THEN 1 ELSE 0 END

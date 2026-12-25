@@ -100,6 +100,18 @@ language queries.
 
 [View Project](https://github.com/aadithyapt/URL-Q-A)
 
+### My analytics projects by tool
+
+| Tool | Project | Deliverables |
+| :--- | :--- | :--- |
+| Excel | [Sales performance dashboard](https://github.com/aadithyapt/Sales_Dashboard) | Interactive workbook, source data and rendered dashboard |
+| Excel | [Employee performance analytics](https://github.com/aadithyapt/EXCEL-PROJECT) | Department selector, KPIs, charts and data |
+| Power BI | [Manufacturing OEE](https://github.com/aadithyapt/POWER-BI/tree/main/manufacturing-oee) | PBIP source, DAX, Power Query and data-derived design preview; Desktop verification pending |
+| SQL | [Retail sales and profitability](https://github.com/aadithyapt/SQL/tree/main/retail-sales-analysis) | Schema, data, SQL queries, executed outputs and visual preview |
+| Python | [Attendance reporting automation](https://github.com/aadithyapt/PYTHON/tree/main/attendance-reporting) | Python code, dataset and generated report |
+| Python | [Customer churn EDA](https://github.com/aadithyapt/Python-for-Data-analysis-and-Data-science/tree/main/customer-churn-eda) | Notebook, script, cohort analysis and charts |
+| Tableau | [Inventory & replenishment analysis](tableau-inventory-analytics/) | Tableau-ready dataset, calculations and dashboard design preview; no native Tableau workbook |
+
 [Explore All Projects](https://github.com/aadithyapt?tab=repositories)
 
 ---
@@ -198,3 +210,4 @@ consulting and long-term analytics collaborations.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F80ED,100:9B51E0&height=100&section=footer" width="100%"/>
 
 </div>
+
