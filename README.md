@@ -53,7 +53,7 @@ Based in Kerala, India | Available for remote projects worldwide.
 
 ## Freelance Analytics Case Studies
 
-Six client-oriented analytics demonstrations with reproducible **synthetic datasets**, source code, validated KPI results, and an interactive HTML dashboard. These are portfolio projects, not claims of completed client engagements.
+Here I share six practical case studies that demonstrate how I approach business analytics, reporting automation and machine learning. Each project includes reproducible **synthetic datasets**, source code, validated KPI results and an interactive dashboard. These are portfolio demonstrations, not completed client engagements.
 
 | Case study | Business solution |
 | :--- | :--- |
@@ -66,7 +66,7 @@ Six client-oriented analytics demonstrations with reproducible **synthetic datas
 
 [**Explore all six case studies**](freelance-analytics-case-studies/) · [Source code](freelance-analytics-case-studies/analysis.py) · [Sample datasets](freelance-analytics-case-studies/data/) · [Analysis outputs](freelance-analytics-case-studies/outputs/)
 
-The collection includes a local interactive dashboard, Python scripts, SQL queries, documented business definitions and independent validation checks. Download or clone the folder and open `dashboard.html` to explore the results.
+I have included an interactive dashboard, Python scripts, SQL queries, documented business definitions and independent validation checks. Download or clone the folder and open `dashboard.html` to explore the results.
 
 ---
 
