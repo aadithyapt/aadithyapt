@@ -81,7 +81,7 @@ I have included an interactive dashboard, Python scripts, SQL queries, documente
 Interactive dashboard for monitoring sales performance, 
 regional trends, product performance and salesperson contributions.
 
-[View Project](https://github.com/aadithyapt/Sales_Dashboard)
+[View Project](https://github.com/aadithyapt/excel-sales-performance-dashboard)
 
 ### HR & Employee Performance Analytics
 
@@ -90,7 +90,7 @@ regional trends, product performance and salesperson contributions.
 Employee performance analysis focused on departmental 
 trends, workforce evaluation and HR decision support.
 
-[View Project](https://github.com/aadithyapt/EXCEL-PROJECT)
+[View Project](https://github.com/aadithyapt/excel-employee-performance-analytics)
 
 ### AI-Powered Web Content Analysis
 
@@ -106,12 +106,12 @@ language queries.
 
 | Tool | Project | Deliverables |
 | :--- | :--- | :--- |
-| Excel | [Sales performance dashboard](https://github.com/aadithyapt/Sales_Dashboard) | Interactive workbook, source data and rendered dashboard |
-| Excel | [Employee performance analytics](https://github.com/aadithyapt/EXCEL-PROJECT) | Department selector, KPIs, charts and data |
-| Power BI | [Manufacturing OEE](https://github.com/aadithyapt/POWER-BI/tree/main/manufacturing-oee) | PBIP source, DAX, Power Query and data-derived design preview; Desktop verification pending |
-| SQL | [Retail sales and profitability](https://github.com/aadithyapt/SQL/tree/main/retail-sales-analysis) | Schema, data, SQL queries, executed outputs and visual preview |
-| Python | [Attendance reporting automation](https://github.com/aadithyapt/PYTHON/tree/main/attendance-reporting) | Python code, dataset and generated report |
-| Python | [Customer churn EDA](https://github.com/aadithyapt/Python-for-Data-analysis-and-Data-science/tree/main/customer-churn-eda) | Notebook, script, cohort analysis and charts |
+| Excel | [Sales performance dashboard](https://github.com/aadithyapt/excel-sales-performance-dashboard) | Interactive workbook, source data and rendered dashboard |
+| Excel | [Employee performance analytics](https://github.com/aadithyapt/excel-employee-performance-analytics) | Department selector, KPIs, charts and data |
+| Power BI | [Manufacturing OEE](https://github.com/aadithyapt/power-bi-manufacturing-oee-analytics/tree/main/manufacturing-oee) | PBIP source, DAX, Power Query and data-derived design preview; Desktop verification pending |
+| SQL | [Retail sales and profitability](https://github.com/aadithyapt/sql-retail-sales-profitability/tree/main/retail-sales-analysis) | Schema, data, SQL queries, executed outputs and visual preview |
+| Python | [Attendance reporting automation](https://github.com/aadithyapt/python-workforce-attendance-analytics/tree/main/attendance-reporting) | Python code, dataset and generated report |
+| Python | [Customer churn EDA](https://github.com/aadithyapt/python-customer-churn-analysis/tree/main/customer-churn-eda) | Notebook, script, cohort analysis and charts |
 | Tableau | [Inventory & replenishment analysis](tableau-inventory-analytics/) | Tableau-ready dataset, calculations and dashboard design preview; no native Tableau workbook |
 
 [Explore All Projects](https://github.com/aadithyapt?tab=repositories)
