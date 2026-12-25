@@ -1,6 +1,6 @@
 # Freelance Analytics Case Studies
 
-A client-oriented demonstration portfolio for **Adithya P T**, covering business intelligence, operational analytics, Excel-ready reporting automation, evidence-based AI workflows and machine learning. All datasets are reproducible **synthetic data**, not confidential client records, actual consulting engagements or promised business results.
+A collection of freelance-ready analytics case studies covering business intelligence, operational analytics, Excel-ready reporting automation, evidence-based AI workflows and machine learning. All datasets are reproducible **synthetic data**, not confidential client records, actual consulting engagements or promised business results.
 
 ## Portfolio projects
 
@@ -70,5 +70,5 @@ Confirm scope, data definitions, privacy obligations and measurable business obj
 
 ## Professional links
 
-- [Adithya P T — GitHub](https://github.com/aadithyapt)
-- [Adithya P T — LinkedIn](https://www.linkedin.com/in/adithyapt/)
+- [GitHub Profile](https://github.com/aadithyapt)
+- [LinkedIn Profile](https://www.linkedin.com/in/adithyapt/)
